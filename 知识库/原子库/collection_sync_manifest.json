@@ -1,0 +1,55 @@
+{
+  "extraction": "ckw-collected-semantic-v1",
+  "sources": {
+    "https://www.youtube.com/watch?v=CshMqdaUGcQ": {
+      "source_path": "youtube_transcript/❹ DK视频转录01 自媒体赚钱 一人商业模式主题内容【持续更新】/260522 在获得超过1亿次观看后，这是我当初最希望拥有的内容系统.md",
+      "sha256": "d01feb7bbadd11cf25ad12c25d2be36df0d4e036fc90c1bcf3c73abc2f1a542a",
+      "atoms": 13
+    },
+    "https://www.youtube.com/watch?v=CZ5WyfbXtH4": {
+      "source_path": "youtube_transcript/❹ DK视频转录01 自媒体赚钱 一人商业模式主题内容【持续更新】/261025 网红的消亡（以及创意工作的未来）.md",
+      "sha256": "ebc0275048dfa2fc9848a91538e06657d443444c12e86fb9c9a4a93d9243ed90",
+      "atoms": 22
+    },
+    "https://www.youtube.com/watch?v=zdshL1IcetU": {
+      "source_path": "youtube_transcript/❹ DK视频转录01 自媒体赚钱 一人商业模式主题内容【持续更新】/261110 2027年最赚钱的AI生意创业指南（完整版）.md",
+      "sha256": "d9de99c0fd6e9b65d138cda2912053ae0caf71d257992ecf4a7d8468907b3f7b",
+      "atoms": 26
+    },
+    "articles/.work/root-article-migration-backup/20260906/260828 We are in the middle of the digital renaissance, please take advantage of it.md": {
+      "source_path": "articles/.work/root-article-migration-backup/20260906/260828 We are in the middle of the digital renaissance, please take advantage of it.md",
+      "sha256": "1540065530039ecad7dddfd8505d2422b6d9d8d3a2e8524d6c2e8885ad348a26",
+      "atoms": 21
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/260828 We are in the middle of the digital renaissance, please take advantage of it.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/260828 We are in the middle of the digital renaissance, please take advantage of it.md",
+      "sha256": "5b94c7fa5cedfd8e1b1972ef517106e991508a239404a090faf668c077330b9c",
+      "atoms": 12
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/260913 You need to be delusional if you want to succeed.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/260913 You need to be delusional if you want to succeed.md",
+      "sha256": "143ee3f6b50d9fff5155793f82a8aa3b12e5e878bd2d00d2ba94761bcd8762c7",
+      "atoms": 12
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/260920 How to launch into a completely new life.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/260920 How to launch into a completely new life.md",
+      "sha256": "3e4ac3af836073880bdc2680c3c6e9d633d7b7426197c49913281d6fe5ad67f0",
+      "atoms": 18
+    },
+    "articles/❷ DK博客通讯文章02 免费文【持续更新】/261006 Full Course- How To Turn Your Interests Into Profitable a Lifestyle Business.md": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/261006 Full Course- How To Turn Your Interests Into Profitable a Lifestyle Business.md",
+      "sha256": "ef926b2d4cdf797e2f11bc2862f31d26544aaddf0b674505a76a7da9a9968ab1",
+      "atoms": 33
+    },
+    "https://eden.so/workshop)，价格是": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/261104 2027年最赚钱的AI创业项目.md",
+      "sha256": "39974ed8a34279c1bd1377dbb5a19aeabf99f262ef85e8b1329faec074ea65e7",
+      "atoms": 11
+    },
+    "https://eden.so/workshop),": {
+      "source_path": "articles/❷ DK博客通讯文章02 免费文【持续更新】/261104 The most lucrative AI business to start in 2027.md",
+      "sha256": "138a33c13bfb97beacfbb130efe22f5edeaf1e441d76f5eba1543b250c8db5fc",
+      "atoms": 13
+    }
+  }
+}
